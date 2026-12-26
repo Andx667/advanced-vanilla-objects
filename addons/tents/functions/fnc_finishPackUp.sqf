@@ -22,7 +22,7 @@ params ["_tent", "_caller"];
 private _item = GVAR(itemOfTent) getOrDefault [toLowerANSI typeOf _tent, ""];
 
 // Somebody else could have packed the tent up meanwhile
-if (isNull _tent || {_item == ""}) exitWith {
+if (isNull _tent || _item == "") exitWith {
     [_caller, _tent] call FUNC(cancel);
 };
 
