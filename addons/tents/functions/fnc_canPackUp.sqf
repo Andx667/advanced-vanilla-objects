@@ -23,7 +23,7 @@ params ["_tent", "_unit"];
 private _item = GVAR(itemOfTent) getOrDefault [toLowerANSI typeOf _tent, ""];
 
 GVAR(enabled)
-&& {_item != ""}
+&& _item != ""
 && {isNull objectParent _unit}
 && {_tent getVariable [QGVAR(canPackUp), true]}
 && {!(_tent getVariable [QGVAR(inUse), false])}
